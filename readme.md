@@ -26,3 +26,4 @@ El proyecto incluye un ejemplo, la descripción de hardware de una compuerta AND
 - **src/ejemplo.pcf** : Especificación de conexión de la entidad *ejemplo* a los pines de la FPGA, incluye comentarios útiles para escribir otras especificaciones para la misma placa.
 - **src/ejemplo_tb.vhd** : Simulación de la entidad *ejemplo* siendo estimulada con la secuencia 00 01 11 10 en sus entradas.
   - Para correr la simulación usar el comando `make out/ejemplo_tb.ghw`
+  - Para ver los resultados (una vez ejecutada la simulación) usar el comando `gtkwave out/ejemplo_tb.ghw`
